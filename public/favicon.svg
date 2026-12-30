@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="74" fill="#09090b"/><defs><linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff3848"/><stop offset="1" stop-color="#a90012"/></linearGradient><filter id="s"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#s)"><path d="M90 420V92h72l211 177V92h72v328h-70L162 203v217z" fill="url(#r)" stroke="#7f1d1d" stroke-width="6" stroke-linejoin="round"/><path d="M438 92h-72v214c0 54-28 84-76 84-31 0-55-12-75-35l-49 47c31 39 74 59 129 59 94 0 143-58 143-162z" fill="#fff" stroke="#b8b8c0" stroke-width="6" stroke-linejoin="round"/><path d="M45 130L450 350" stroke="#fff" stroke-width="24"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="72" fill="#050505"/>
+<defs><linearGradient id="crimson" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DC2626"/><stop offset="1" stop-color="#8f1018"/></linearGradient><filter id="depth" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#depth)" stroke-linejoin="round">
+<path d="M105 415V95h70l206 172V95h76v320h-74L181 215v200z" fill="url(#crimson)" stroke="#7f1d1d" stroke-width="5"/>
+<path d="M442 95h-76v213c0 54-27 82-75 82-31 0-55-12-75-35l-48 47c31 38 74 57 128 57 94 0 146-57 146-160z" fill="#fff" stroke="#d4d4d8" stroke-width="5"/>
+<path d="M48 133L458 354" stroke="#fff" stroke-width="24" stroke-linecap="square"/>
+</g></svg>
