@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
-import { InquiryForm, Reveal } from "@/components/site";
+import { useEffect, useState } from "react";
+import { InquiryForm } from "@/components/site";
 
 const stats = [["-20%", "ACoS improvement*"], ["+25%", "Ad sales growth*"], ["200+", "SKUs managed*"], ["+15%", "CTR uplift*"]];
 const CLIENT_REVIEWS = [
