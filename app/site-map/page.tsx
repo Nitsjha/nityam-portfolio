@@ -1,6 +1,9 @@
 import Link from "next/link";
 
-const groups = [
+type SitemapItem = { label: string; href: string; external?: boolean };
+type SitemapGroup = { title: string; items: SitemapItem[] };
+
+const groups: SitemapGroup[] = [
   {
     title: "Core Pages",
     items: [
