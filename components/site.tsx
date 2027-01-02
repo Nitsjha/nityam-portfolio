@@ -3,7 +3,7 @@ import Link from "next/link";
 import {useEffect,useState} from "react";
 import {motion} from "framer-motion";
 import BrandLogo from "@/components/BrandLogo";
-const links=[["Home","/"],["Services","/services"],["Resume","/resume"],["Blogs","/blogs"],["Contact","/contact"]];
+const links=[["Home","/"],["Services","/services"],["Blogs","/blogs"],["Resume","/resume"],["Contact","/contact"]];
 const footerLinks=[["Home","/"],["Services","/services"],["Resume","/resume"],["Contact","/contact"]];
 const wa="https://wa.me/919211960712?text=Hi";
 function TalkButton(){return <a href={wa} target="_blank" rel="noopener noreferrer" className="talk-button">Let’s Talk <span aria-hidden="true" className="text-red-500">↗</span></a>}
